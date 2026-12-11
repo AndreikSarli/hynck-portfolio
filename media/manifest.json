@@ -1,0 +1,192 @@
+[
+  {
+    "file": "media/screenshots/01-landing.png",
+    "captured": "2026-12-04",
+    "width": 535,
+    "height": 457,
+    "description": "Recorte da mensagem principal e dos dois caminhos da landing; não inclui indicadores promocionais nem miniaturas com fotos.",
+    "privacy": "Recorte e ocultação opaca de fotografias; identificação da sessão excluída quando visível.",
+    "origin": "Captura da aplicação em dezembro de 2026"
+  },
+  {
+    "file": "media/screenshots/02-dashboard.png",
+    "captured": "2026-12-04",
+    "width": 1273,
+    "height": 646,
+    "description": "Dashboard com hero, opções buscar/oferecer e sugestões. Saudação da sessão ocultada.",
+    "privacy": "Recorte e ocultação opaca de fotografias; identificação da sessão excluída quando visível.",
+    "origin": "Captura da aplicação em dezembro de 2026"
+  },
+  {
+    "file": "media/screenshots/03-busca-filtros.png",
+    "captured": "2026-12-04",
+    "width": 1273,
+    "height": 646,
+    "description": "Busca por Design com duas pessoas e filtros laterais.",
+    "privacy": "Recorte e ocultação opaca de fotografias; identificação da sessão excluída quando visível.",
+    "origin": "Captura da aplicação em dezembro de 2026"
+  },
+  {
+    "file": "media/screenshots/04-perfil.png",
+    "captured": "2026-12-04",
+    "width": 1273,
+    "height": 646,
+    "description": "Perfil com Quem é, Pode ajudar com e estatísticas demonstrativas.",
+    "privacy": "Recorte e ocultação opaca de fotografias; identificação da sessão excluída quando visível.",
+    "origin": "Captura da aplicação em dezembro de 2026"
+  },
+  {
+    "file": "media/screenshots/05-hynckard.png",
+    "captured": null,
+    "archivedUse": "2026-10-27",
+    "width": 252,
+    "height": 457,
+    "description": "Recorte de Hynckard de captura real já utilizada na apresentação de outubro. Data original do asset não registrada; utilizada em outubro.",
+    "privacy": "Recorte e ocultação opaca de fotografias; identificação da sessão excluída quando visível.",
+    "origin": "Captura arquivada da apresentação de outubro de 2026"
+  },
+  {
+    "file": "media/screenshots/06-pedidos.png",
+    "captured": "2026-12-04",
+    "width": 1273,
+    "height": 646,
+    "description": "Pedidos de exemplo com urgência, solidariedade e ações.",
+    "privacy": "Recorte e ocultação opaca de fotografias; identificação da sessão excluída quando visível.",
+    "origin": "Captura da aplicação em dezembro de 2026"
+  },
+  {
+    "file": "media/screenshots/07-solicitacao.png",
+    "captured": "2026-12-04",
+    "width": 554,
+    "height": 681,
+    "description": "Modal de Hynckar: assunto, descrição, chat padrão, duração e valores fictícios. Solicitação não enviada durante a captura.",
+    "privacy": "Recorte e ocultação opaca de fotografias; identificação da sessão excluída quando visível.",
+    "origin": "Captura da aplicação em dezembro de 2026"
+  },
+  {
+    "file": "media/screenshots/08-chat-simulado.png",
+    "captured": "2026-10-27",
+    "width": 500,
+    "height": 667,
+    "description": "Conversa real do protótipo, com mensagem de exemplo e resposta automática da contraparte. Não reexecutada em dezembro.",
+    "privacy": "Recorte e ocultação opaca de fotografias; identificação da sessão excluída quando visível.",
+    "origin": "Captura arquivada da apresentação de outubro de 2026"
+  },
+  {
+    "file": "media/screenshots/09-mobile-busca.png",
+    "captured": "2026-12-04",
+    "width": 383,
+    "height": 784,
+    "description": "Busca mobile com Hynckard e navegação inferior. Viewport solicitado 390 × 844, altura efetiva 845.",
+    "privacy": "Recorte e ocultação opaca de fotografias; identificação da sessão excluída quando visível.",
+    "origin": "Captura da aplicação em dezembro de 2026"
+  },
+  {
+    "file": "media/screenshots/10-mobile-filtros.png",
+    "captured": "2026-12-04",
+    "width": 383,
+    "height": 821,
+    "description": "Painel mobile de filtros; conteúdo inferior exige rolagem. Sem avatares visíveis no painel.",
+    "privacy": "Recorte e ocultação opaca de fotografias; identificação da sessão excluída quando visível.",
+    "origin": "Captura da aplicação em dezembro de 2026"
+  },
+  {
+    "file": "media/screenshots/11-cadastro-desktop.png",
+    "captured": "2026-12-04",
+    "width": 640,
+    "height": 625,
+    "description": "Formulário de cadastro vazio em desktop; recorte sem dados de acesso.",
+    "privacy": "Dados de demonstração; sem credenciais.",
+    "origin": "Captura da aplicação com cadastro vazio ou conta de demonstração."
+  },
+  {
+    "file": "media/screenshots/12-onboarding-boas-vindas.png",
+    "captured": "2026-12-04",
+    "width": 535,
+    "height": 799,
+    "description": "Boas-vindas e início da montagem do Hynckard.",
+    "privacy": "Dados de demonstração; sem credenciais.",
+    "origin": "Captura da aplicação com cadastro vazio ou conta de demonstração."
+  },
+  {
+    "file": "media/screenshots/13-onboarding-identidade.png",
+    "captured": "2026-12-04",
+    "width": 535,
+    "height": 799,
+    "description": "Identidade do perfil de demonstração, cidade e opção de foto.",
+    "privacy": "Dados de demonstração; sem credenciais.",
+    "origin": "Captura da aplicação com cadastro vazio ou conta de demonstração."
+  },
+  {
+    "file": "media/screenshots/14-onboarding-apresentacao.png",
+    "captured": "2026-12-04",
+    "width": 535,
+    "height": 799,
+    "description": "Etapa de apresentação no primeiro acesso.",
+    "privacy": "Dados de demonstração; sem credenciais.",
+    "origin": "Captura da aplicação com cadastro vazio ou conta de demonstração."
+  },
+  {
+    "file": "media/screenshots/15-onboarding-habilidades.png",
+    "captured": "2026-12-04",
+    "width": 535,
+    "height": 799,
+    "description": "Etapa de habilidades e conhecimentos.",
+    "privacy": "Dados de demonstração; sem credenciais.",
+    "origin": "Captura da aplicação com cadastro vazio ou conta de demonstração."
+  },
+  {
+    "file": "media/screenshots/16-onboarding-canais.png",
+    "captured": "2026-12-04",
+    "width": 535,
+    "height": 799,
+    "description": "Escolha de canais de atendimento.",
+    "privacy": "Dados de demonstração; sem credenciais.",
+    "origin": "Captura da aplicação com cadastro vazio ou conta de demonstração."
+  },
+  {
+    "file": "media/screenshots/17-onboarding-valor.png",
+    "captured": "2026-12-04",
+    "width": 535,
+    "height": 799,
+    "description": "Configuração de valor demonstrativo.",
+    "privacy": "Dados de demonstração; sem credenciais.",
+    "origin": "Captura da aplicação com cadastro vazio ou conta de demonstração."
+  },
+  {
+    "file": "media/screenshots/18-onboarding-interesses.png",
+    "captured": "2026-12-04",
+    "width": 535,
+    "height": 799,
+    "description": "Personalização dos interesses.",
+    "privacy": "Dados de demonstração; sem credenciais.",
+    "origin": "Captura da aplicação com cadastro vazio ou conta de demonstração."
+  },
+  {
+    "file": "media/screenshots/19-hynckard-novo-mobile.png",
+    "captured": "2026-12-04",
+    "width": 390,
+    "height": 845,
+    "description": "Prévia mobile do Hynckard novo, sem características de avaliações anteriores.",
+    "privacy": "Dados de demonstração; sem credenciais.",
+    "origin": "Captura da aplicação com cadastro vazio ou conta de demonstração."
+  },
+  {
+    "file": "media/screenshots/20-onboarding-final-mobile.png",
+    "captured": "2026-12-04",
+    "width": 390,
+    "height": 845,
+    "description": "Conclusão do onboarding e cartão recém-criado em viewport mobile.",
+    "privacy": "Dados de demonstração; sem credenciais.",
+    "origin": "Captura da aplicação com cadastro vazio ou conta de demonstração."
+  },
+  {
+    "file": "media/screenshots/21-hynckard-gabriel-mobile.png",
+    "captured": "2026-12-04",
+    "width": 528,
+    "height": 789,
+    "description": "Hynckard demonstrativo do Gabriel com foto, em viewport mobile.",
+    "privacy": "Dados de demonstração; sem credenciais. Foto do Gabriel usada com autorização para apresentação.",
+    "origin": "Captura da aplicação com cadastro vazio ou conta de demonstração."
+  }
+]
