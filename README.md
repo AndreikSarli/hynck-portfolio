@@ -40,7 +40,11 @@ A aplicação publicada inclui perfis e pedidos identificados como demonstrativo
 
 ## Evolução e galeria
 
-A documentação e as capturas anteriores, disponíveis no histórico deste repositório, representam a fase de protótipo. A galeria da versão fullstack está em atualização.
+![Dashboard](desktop/dashboard-desktop.png)
+
+<p><img src="mobile/dashboard-mobile.png" width="240" alt="Dashboard mobile"> <img src="mobile/hynckard-mobile.png" width="240" alt="Hynckard"> <img src="mobile/pedidos-mobile.png" width="240" alt="Pedidos"></p>
+
+[Galeria completa — 20 capturas](docs/galeria.md) · [Arquitetura](docs/arquitetura.md) · [Funcionalidades](docs/funcionalidades.md) · [Evolução](docs/evolucao.md) · [Limitações](docs/limites-e-proximos-passos.md)
 
 ## Autor e direitos
 
