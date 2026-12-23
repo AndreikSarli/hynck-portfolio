@@ -1,5 +1,7 @@
 # HYNCK
 
+![HYNCK](https://raw.githubusercontent.com/AndreikSarli/AndreikSarli/ed50ec19b29a53960c877c678f9497d5f2cb2d41/assets/hynck.svg)
+
 *Para quem busca. Para quem é.*
 
 **Plataforma autoral de conexões humanas · Angular · C# · ASP.NET Core · PostgreSQL · PWA**
