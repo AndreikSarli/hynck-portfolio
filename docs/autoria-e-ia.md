@@ -1,9 +1,7 @@
-# Minha participação no projeto
+# Concepção e desenvolvimento
 
-Idealizei a Hynck, defini sua proposta, o perfil único, o Hynckard e a avaliação por características. Escolhi referências, organizei os fluxos e trabalhei na prototipação e no refinamento das telas.
+Andreik Costa dos Santos El Sarli — idealizador e desenvolvedor da HYNCK.
 
-Durante o desenvolvimento em Angular, utilizei ferramentas de IA para apoiar a implementação, investigar problemas, organizar o código e preparar a documentação. Testei manualmente os fluxos, comparei capturas em desktop e mobile e indiquei correções quando o resultado não correspondia ao esperado.
+O trabalho envolve concepção do produto, requisitos, identidade visual, fluxos, critérios de aceitação, desenvolvimento, investigação técnica, testes e validação. A aplicação evoluiu de um protótipo Angular para uma solução fullstack com ASP.NET Core e PostgreSQL.
 
-Esse processo me ajudou a entender melhor a relação entre as regras do produto, a interface e o código. Continuo aprofundando meus fundamentos de Angular, TypeScript, testes e segurança para ampliar minha autonomia no desenvolvimento.
-
-O código-fonte permanece privado. Neste portfólio compartilho a documentação, as capturas e as demonstrações do projeto.
+Ferramentas de IA apoiaram a implementação e a investigação técnica. O uso dessas ferramentas não implica domínio individual de toda a arquitetura.
