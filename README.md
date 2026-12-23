@@ -1,5 +1,7 @@
 # HYNCK
 
+*Para quem busca. Para quem é.*
+
 **Plataforma autoral de conexões humanas · Angular · C# · ASP.NET Core · PostgreSQL · PWA**
 
 Conectar pessoas pelo que sabem fazer, reconhecê-las pelo que são e abrir oportunidades pelo potencial que carregam.
@@ -9,6 +11,16 @@ Conectar pessoas pelo que sabem fazer, reconhecê-las pelo que são e abrir opor
 ## Sobre o projeto
 
 A HYNCK nasceu durante minha formação no Ford Enter e evoluiu de um protótipo front-end para uma aplicação fullstack implantada, apresentada como TCC em dezembro de 2026.
+
+A HYNCK nasceu da percepção de que a falta de oportunidades não significa falta de potencial. Muitas pessoas possuem habilidades e características humanas valiosas, mas encontram dificuldades para demonstrá-las, conquistar experiência e alcançar oportunidades profissionais.
+
+A plataforma propõe um ambiente onde pessoas possam ser descobertas pelo que sabem fazer, reconhecidas pelo que são e conectadas a possibilidades de colaboração, trabalho, geração de renda e desenvolvimento pessoal.
+
+| Descoberta | Reconhecimento | Oportunidade | Crescimento |
+| --- | --- | --- | --- |
+| Encontrar habilidades | Valorizar características humanas | Conectar pessoas | Desenvolver potencial |
+
+A geração de renda é parte da visão do produto, não uma funcionalidade de pagamento implementada.
 
 ## Funcionalidades
 
@@ -22,7 +34,7 @@ A HYNCK nasceu durante minha formação no Ford Enter e evoluiu de um protótipo
 
 ## Concepção e desenvolvimento
 
-Idealizei o produto, defini requisitos, identidade visual, fluxos e critérios de aceitação, conduzi a evolução das interfaces e a validação da aplicação. Utilizei ferramentas de IA como apoio ao desenvolvimento e à investigação técnica.
+Idealizei o produto, defini requisitos, identidade visual, fluxos e critérios de aceitação, conduzi a evolução das interfaces e a validação da aplicação.
 
 ## Arquitetura
 
